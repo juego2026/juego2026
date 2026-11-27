@@ -46,10 +46,3 @@ func _on_zona_tala_body_exited(body: Node2D) -> void:
 		
 		print("El jugador se ha alejado del árbol.")
 		
-		# Esta función permite probar la tala sin usar todavía el personaje.
-# Solo funcionará mientras tengamos esta prueba activada.
-func _unhandled_key_input(event: InputEvent) -> void:
-	# Si pulsamos la tecla T, simulamos un golpe al árbol.
-	if event is InputEventKey and event.pressed and not event.echo:
-		if event.keycode == KEY_T:
-			recibir_golpe()
